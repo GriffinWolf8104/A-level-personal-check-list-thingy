@@ -15,7 +15,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f7f7f5,#101010);--card:light-dark(#ffffff,#1a1a1a);--ink:light-dark(#141414,#efefec);--mute:light-dark(#5d5d5a,#a3a3a0);--line:light-dark(#e2e2de,#2c2c2c);--film:light-dark(#141414,#000);--red:light-dark(#7c3aed,#b794ff);--rest:light-dark(#eef3ee,#18201a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 64px}
 h1{font:800 clamp(32px,6vw,46px)/1.05 Archivo,sans-serif;margin:0 0 8px;text-wrap:balance}
 .sub{color:var(--mute);margin:0 0 22px}
@@ -29,33 +29,33 @@ h1{font:800 clamp(32px,6vw,46px)/1.05 Archivo,sans-serif;margin:0 0 8px;text-wra
 .strip{background:var(--film);color:#fff;padding:10px 16px 10px;position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
 .strip::before,.strip::after{content:"";position:absolute;left:0;right:0;height:5px;background:repeating-linear-gradient(90deg,transparent 0 8px,#fff3 8px 16px)}
 .strip::before{top:2px}.strip::after{bottom:2px}
-.strip h2{font:700 20px/1.2 Archivo,sans-serif;margin:0}
-.strip span{font-size:14px;color:#cfcfcf}
-.where{font:700 13px/1.2 Inter,sans-serif;color:var(--red);margin:0;padding:14px 16px 0}
+.strip h2{font:700 23px/1.2 Archivo,sans-serif;margin:0}
+.strip span{font-size:16px;color:#cfcfcf}
+.where{font:700 15px/1.2 Inter,sans-serif;color:var(--red);margin:0;padding:14px 16px 0}
 .sub{margin:0;padding:4px 4px 10px}
-.sub li{border-top:0}.sub label{padding:6px 12px;min-height:40px}.sub .box{width:22px;height:22px}
-.sub input:checked+.box::after{font-size:26px;inset:-8px 0 0 2px}
-.sub .t b{font-weight:500;font-size:15px}
-.sub .sh{font:700 13px/1.2 Inter,sans-serif;color:var(--red);padding:14px 12px 2px}
-.note{padding:10px 16px 0;color:var(--mute);font-size:15px;margin:0}
+.sub li{border-top:0}.sub label{padding:9px 12px;min-height:50px}.sub .box{width:30px;height:30px}
+.sub input:checked+.box::after{font-size:35px;inset:-11px 0 0 3px}
+.sub .t b{font-weight:500;font-size:18px}
+.sub .sh{font:700 15px/1.2 Inter,sans-serif;color:var(--red);padding:14px 12px 2px}
+.note{padding:10px 16px 0;color:var(--mute);font-size:17px;margin:0}
 ul{list-style:none;margin:0;padding:6px 0}
 li{border-top:1px solid var(--line)}li:first-child{border-top:0}
-label{display:flex;gap:14px;padding:12px 16px;cursor:pointer;min-height:44px;align-items:flex-start}
+label{display:flex;gap:16px;padding:14px 16px;cursor:pointer;min-height:52px;align-items:flex-start}
 input{position:absolute;opacity:0;width:1px;height:1px}
-.box{flex:none;width:26px;height:26px;border:2px solid var(--mute);border-radius:6px;position:relative;margin-top:1px}
+.box{flex:none;width:34px;height:34px;border:2.5px solid var(--mute);border-radius:6px;position:relative;margin-top:1px}
 input:focus-visible+.box{outline:3px solid var(--red);outline-offset:2px}
 input:checked+.box{border-color:var(--red)}
-input:checked+.box::after{content:"✓";position:absolute;inset:-9px 0 0 3px;font:30px/1 "Permanent Marker",cursive;color:var(--red)}
-.t b{font-weight:600}
-.t small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+input:checked+.box::after{content:"✓";position:absolute;inset:-12px 0 0 4px;font:40px/1 "Permanent Marker",cursive;color:var(--red)}
+.t b{font-weight:600;font-size:19px}
+.t small{display:block;color:var(--mute);font-size:16px;margin-top:2px}
 input:checked~.t b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--mute)}
-.restday{background:var(--rest);padding:16px;font-weight:500}
-.done{font:22px "Permanent Marker",cursive;color:var(--red);padding:4px 16px 12px;display:none}
+.restday{background:var(--rest);padding:18px;font-weight:500;font-size:19px}
+.done{font:26px "Permanent Marker",cursive;color:var(--red);padding:4px 16px 12px;display:none}
 .day.all .done{display:block}
 .tips{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-top:28px}
-.tips h3{font:700 18px Archivo,sans-serif;margin:0 0 8px}
+.tips h3{font:700 21px Archivo,sans-serif;margin:0 0 8px}
 .tips p{margin:6px 0}
-button{font:500 15px Inter,sans-serif;background:none;border:1px solid var(--line);color:var(--mute);padding:10px 16px;border-radius:8px;cursor:pointer;min-height:44px;margin-top:20px}
+button{font:500 17px Inter,sans-serif;background:none;border:1px solid var(--line);color:var(--mute);padding:10px 16px;border-radius:8px;cursor:pointer;min-height:44px;margin-top:20px}
 button:focus-visible{outline:3px solid var(--red)}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
 </style>
